@@ -42,6 +42,11 @@ export default function Home() {
             eos qui ratione voluptatem sequi nesciunt.
           </p>
         </div>
+        <div className="mt-12 text-sm text-zinc-500 dark:text-zinc-500">
+          <a href="mailto:inbox@linmatthew.com" className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+            inbox@linmatthew.com
+          </a>
+        </div>
       </main>
     </div>
   );
